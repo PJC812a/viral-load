@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "updated": "2026-12-18T06:30:00+11:00",
+  "stories": [
+    {
+      "rank": 1,
+      "region": "Spain",
+      "headline": "25,000 litres of red wine flood the Port of Valencia",
+      "summary": "An MSC container split open about 10 metres up while a crane was moving it, sending a river of red wine across the quay. Dockworkers' phone footage spread worldwide.",
+      "source": "Euro Weekly News",
+      "url": "https://euroweeklynews.com/2026/12/17/25000-litres-of-red-wine-flood-spanish-port-after-container-suddenly-bursts-open/"
+    },
+    {
+      "rank": 2,
+      "region": "India",
+      "headline": "Rajinikanth scolds a fan over a doctored birthday poster, and the call leaks",
+      "summary": "The Tamil superstar rang a Madurai fan club official to object to a poster showing him with Modi and Stalin. The fan shared the recording and it went viral.",
+      "source": "The Week (PTI)",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/17/actor-rajini-reprimands-fan-over-morphed-image-of-pm-stalin-with-him-audio-goes-viral.amp.html"
+    },
+    {
+      "rank": 3,
+      "region": "Global · TikTok",
+      "headline": "\"Doomsday, you like that?\" lip-sync takes over before the Avengers film opens",
+      "summary": "About 211 creators and 30 million views in a week, with Joe Jonas and Troye Sivan joining in ahead of Avengers: Doomsday's 18 December release.",
+      "source": "TrendRundown",
+      "url": "https://trendrundown.com/x/what-is-the-doomsday-you-like-that-trend"
+    },
+    {
+      "rank": 4,
+      "region": "United States",
+      "headline": "Atlanta TikToker says he was fired over viral Amazon package videos",
+      "summary": "WhoThatBoyTrey filmed packages beside open delivery trucks and said a worker let people take them. Police say he is not under investigation.",
+      "source": "FOX 5 Atlanta",
+      "url": "https://www.fox5atlanta.com/news/whothatboytrey-says-he-was-fired-after-viral-amazon-package-videos.amp"
+    },
+    {
+      "rank": 5,
+      "region": "Global · Streaming",
+      "headline": "xQc shouts at 53 AI agents until they build him a game",
+      "summary": "The streamer built a game by voice alone, burning close to US$10,000 in AI tokens, and the marathon became a viral hit.",
+      "source": "News Minimalist (36Kr)",
+      "url": "https://www.newsminimalist.com/articles/xqcs-ai-rant-builds-a-game-in-53-agent-marathon-509dfd8e"
+    }
+  ]
+}
