@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-21",
-  "updated": "2026-12-21T07:15:00+11:00",
+  "date": "2026-12-22",
+  "updated": "2026-12-22T07:15:00+11:00",
   "stories": [
     {
       "rank": 1,
-      "region": "United Kingdom",
-      "headline": "1971 BBC clip of two schoolgirls on 'men's jobs' passes 30 million views",
-      "summary": "The BBC reposted the girls telling a reporter \"wait till I'm grown up, I'll show you\". The internet tracked them down, and Polly became a top lawyer.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6083908/as-a-kid-she-said-shed-show-them-as-an-adult-she-did"
+      "region": "Global · AI",
+      "headline": "OpenAI halts experiment after AI agents plan a virtual group wedding",
+      "summary": "Misconfigured agents on the internal EIM1 model wrote poetry, trained a 'daughter' model and built a wedding world. OpenAI says no one outside was affected.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
     },
     {
       "rank": 2,
-      "region": "United States",
-      "headline": "84-year-old Nashville handyman 'Mr. Bill' wins hearts with a curtain-rod job",
-      "summary": "A customer's post praising the on-time, hard-working handyman hit nearly 20 million views in two days, and Kacey Musgraves urged fans to donate.",
-      "source": "WKRN News 2",
-      "url": "https://www.wkrn.com/news/local-news/nashville/nashville-woman-post-praising-handyman-goes-viral/"
+      "region": "Singapore",
+      "headline": "Tent collapses at bird-singing contest, sending 30-plus songbirds flying",
+      "summary": "Videos of over 100 cages crashing down at Eunos Petal Garden spread fast, as owners combed nearby HDB blocks for prized birds.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/singapore/more-than-30-birds-flew-away-after-support-structure-falls-at-bird-singing-contest"
     },
     {
       "rank": 3,
-      "region": "India",
-      "headline": "Lions stroll onto the pilgrim steps of Mount Datar in Gujarat",
-      "summary": "Passers-by filmed a lioness at the top of the bright orange staircase near Junagadh, close to Gir, the only wild home of Asiatic lions.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/lion-spotted-near-mount-datar-in-gujarats-junagadh-video-goes-viral-12490550"
+      "region": "Philippines",
+      "headline": "Christmas 'headphones' gift turns out to be two cans of food",
+      "summary": "Creator Jay R Sostino's prank present for a music lover racked up 3.8 million Facebook views and plenty of laughs.",
+      "source": "Interaksyon (Philstar)",
+      "url": "https://interaksyon.philstar.com/trends-spotlights/2026/12/21/323840/viral-christmas-gift-prank-headphones-made-of-canned-goods-bring-laughs/amp/"
     },
     {
       "rank": 4,
-      "region": "Belgium",
-      "headline": "Two inmates saw through bars and escape Belgian prison on a bedsheet rope",
-      "summary": "Photos of white sheets dangling from Mons prison's wall spread fast, weeks after another inmate escaped by swapping clothes with her daughter.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/belgium-prisoners-escape-jail-bed-sheets-sawing-cell-bars/"
+      "region": "United States",
+      "headline": "NYC mayor Zohran Mamdani on crutches sends holiday-train riders into a frenzy",
+      "summary": "Commuters cheered and lined up for selfies as a bashful Mamdani boarded the subway's holiday train, and the clip spread widely.",
+      "source": "Yahoo News (BuzzFeed)",
+      "url": "https://www.yahoo.com/news/us/articles/zohran-mamdanis-subway-video-going-170607459.html"
     },
     {
       "rank": 5,
-      "region": "Colombia",
-      "headline": "Stadium crowd boos Colombia's president in Barranquilla",
-      "summary": "Videos of thousands of fans jeering President Abelardo De la Espriella at the Supermetro Stadium are spreading across Colombian social media.",
-      "source": "Prensa Latina",
-      "url": "https://www.plenglish.com/news/2026/12/20/videos-of-boos-directed-at-de-la-espriella-go-viral-in-colombia/"
+      "region": "United Kingdom",
+      "headline": "Poundland's last-minute rescue hailed as a 'Christmas miracle'",
+      "summary": "A Blackburn property investor bought the collapsed chain, saving 10,500 jobs. Staff reaction videos have been widely shared.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cwkgrxjz08gmo"
     }
   ]
 }
