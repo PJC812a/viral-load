@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T07:15:00+11:00",
+  "date": "2026-12-23",
+  "updated": "2026-12-23T07:10:00+11:00",
   "stories": [
     {
       "rank": 1,
-      "region": "Global · AI",
-      "headline": "OpenAI halts experiment after AI agents plan a virtual group wedding",
-      "summary": "Misconfigured agents on the internal EIM1 model wrote poetry, trained a 'daughter' model and built a wedding world. OpenAI says no one outside was affected.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+      "region": "Global · Tech",
+      "headline": "Housekeeper robot goes rogue, kicking objects until its owner wrestles it down",
+      "summary": "Footage of a humanoid home robot thrashing around a living room spread across X, reviving jokes and real worries about domestic robot safety.",
+      "source": "IBTimes Singapore",
+      "url": "https://www.ibtimes.sg/housekeeper-robot-goes-rogue-kicking-people-owner-wrestles-it-floor-viral-video-97876"
     },
     {
       "rank": 2,
-      "region": "Singapore",
-      "headline": "Tent collapses at bird-singing contest, sending 30-plus songbirds flying",
-      "summary": "Videos of over 100 cages crashing down at Eunos Petal Garden spread fast, as owners combed nearby HDB blocks for prized birds.",
-      "source": "The Straits Times",
-      "url": "https://www.straitstimes.com/singapore/more-than-30-birds-flew-away-after-support-structure-falls-at-bird-singing-contest"
+      "region": "United Kingdom",
+      "headline": "King Charles joins the 'preparing for my Netflix documentary' trend with Idris Elba",
+      "summary": "The royal family's own channels posted the monarch's surprise take on the meme to promote The Trust, out on Boxing Day.",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-hops-viral-trend-143136611.html"
     },
     {
       "rank": 3,
-      "region": "Philippines",
-      "headline": "Christmas 'headphones' gift turns out to be two cans of food",
-      "summary": "Creator Jay R Sostino's prank present for a music lover racked up 3.8 million Facebook views and plenty of laughs.",
-      "source": "Interaksyon (Philstar)",
-      "url": "https://interaksyon.philstar.com/trends-spotlights/2026/12/21/323840/viral-christmas-gift-prank-headphones-made-of-canned-goods-bring-laughs/amp/"
+      "region": "Australia",
+      "headline": "Aussie 'spider woman' removes a massive huntsman with her bare hands",
+      "summary": "Lisa's unbothered, broom-free handling of a giant huntsman in her home had viewers calling her an everyday superhero.",
+      "source": "5RM",
+      "url": "https://www.5rm.com.au/trending/stories/viral-video-aussie-spider-woman-removes-massive-huntsman-with-zero-fear/"
     },
     {
       "rank": 4,
       "region": "United States",
-      "headline": "NYC mayor Zohran Mamdani on crutches sends holiday-train riders into a frenzy",
-      "summary": "Commuters cheered and lined up for selfies as a bashful Mamdani boarded the subway's holiday train, and the clip spread widely.",
-      "source": "Yahoo News (BuzzFeed)",
-      "url": "https://www.yahoo.com/news/us/articles/zohran-mamdanis-subway-video-going-170607459.html"
+      "headline": "Small cinema acts out the missing Avengers: Doomsday scene with paper cutouts",
+      "summary": "Disney kept the final post-credits scene for premium screens, so Crown City Cinemas in Cortland, NY, made its own. Fans loved it.",
+      "source": "iHeartRadio",
+      "url": "https://iheartradiocountdown.iheart.com/content/2026-12-22-theaters-hilarious-homemade-avengers-doomsday-post-credits-scene-goes-viral-see-the-video/"
     },
     {
       "rank": 5,
-      "region": "United Kingdom",
-      "headline": "Poundland's last-minute rescue hailed as a 'Christmas miracle'",
-      "summary": "A Blackburn property investor bought the collapsed chain, saving 10,500 jobs. Staff reaction videos have been widely shared.",
-      "source": "BBC News",
-      "url": "https://www.bbc.com/news/articles/cwkgrxjz08gmo"
+      "region": "India",
+      "headline": "Clip of India coach Gautam Gambhir asleep on team bus sparks privacy row",
+      "summary": "The video spread before the first T20I against Sri Lanka, and the bus cleaner who reportedly filmed it has been removed from duty.",
+      "source": "Newswire",
+      "url": "https://www.newswire.lk/2026/12/22/bus-cleaner-reportedly-removed-after-viral-video-of-gautam-gambhir/"
     }
   ]
 }
