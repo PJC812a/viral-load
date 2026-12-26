@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-26",
-  "updated": "2026-12-26T07:10:00+11:00",
+  "date": "2026-12-27",
+  "updated": "2026-12-27T07:10:00+11:00",
   "stories": [
     {
       "rank": 1,
       "region": "Australia",
-      "headline": "Viral video helps an 81-year-old lawn mower finally retire for Christmas",
-      "summary": "Paul McCarthy mowed lawns seven days a week to support his wife. A creator's video and GoFundMe drew more than 27,000 donations worldwide.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/"
+      "headline": "Sydney's wettest Christmas on record leaves Manly streets knee-deep in water",
+      "summary": "A Manly local's 'Happy Boxing Day, we are pretty flooded' clip spread widely, with jokes that the beach had come to them.",
+      "source": "news.com.au",
+      "url": "https://www.news.com.au/lifestyle/real-life/news-life/waterfront-property-aussies-wild-reaction-to-shock-floods/news-story/8f1be701a1672eee2b45c3607457d41f"
     },
     {
       "rank": 2,
-      "region": "Wales · Hollywood",
-      "headline": "Anthony Hopkins, 88, dances to Jingle Bells while cooking Christmas dinner",
-      "summary": "Wearing a 'Cymru am Byth' apron, the actor sang and shimmied at his stove in a 28-second clip fans loved for its pure joy.",
-      "source": "Primetimer",
-      "url": "https://www.primetimer.com/features/a-viral-video-shows-88-year-old-anthony-hopkins-dancing-to-jingle-bells-while-preparing-christmas-dinner"
+      "region": "Peru",
+      "headline": "TV network accused of splicing an AI mayo ad into Jim Carrey's The Grinch",
+      "summary": "Viewers shared a clip of the Grinch being force-fed chicken with condiment branding, sparking outrage and confusion across South America.",
+      "source": "CinemaBlend",
+      "url": "https://www.cinemablend.com/movies/tv-network-backlash-ai-ad-jim-carrey-grinch-movie"
     },
     {
       "rank": 3,
-      "region": "Cameroon · Africa",
-      "headline": "One face, 54 countries: creator's Africa make-up video hits 22.5 million views",
-      "summary": "Hamed Toumassie transforms through looks inspired by every African nation in 74 seconds, drawing over two million likes in a day.",
-      "source": "Daily News Egypt",
-      "url": "https://africa.dailynewsegypt.com/54-faces-one-africa-cameroonian-creator-hamed-toumassie-takes-social-media-by-storm/"
+      "region": "India",
+      "headline": "Fort Kochi's 200-year-old rain tree glows blue as a giant natural Christmas tree",
+      "summary": "Clips of the canopy lit with a reported 200,000-plus bulbs went viral, with one viewer saying it was 'giving Pandora'.",
+      "source": "CBSE India",
+      "url": "https://cbseindia.org/article/fort-kochi-christmas-tree-viral-video-200-year-old-rain-tree-glows-blue-asia-s-largest"
     },
     {
       "rank": 4,
-      "region": "United States",
-      "headline": "Boy, 8, tells Trump he has never heard of Melania, with her sitting right there",
-      "summary": "The NORAD Santa-tracker call from Mar-a-Lago got a simple 'No' from the child. Melania laughed and the moment spread fast.",
-      "source": "Yahoo News Canada",
-      "url": "https://ca.news.yahoo.com/oh-no-terrible-boy-8-122856397.html"
+      "region": "Global · AI",
+      "headline": "Developer plays a vinyl record with just an iPhone camera and an AI model",
+      "summary": "Matt Beton filmed the grooves and had GPT-6.3 Astra write software to turn the pixels into sound. His clip hit 3.9 million views on X.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
     },
     {
       "rank": 5,
-      "region": "Pakistan · Oman",
-      "headline": "Pakistan PM pounds the podium while admitting India's economy pulled ahead",
-      "summary": "Shehbaz Sharif's fist-waving speech in Muscat, shaking the microphone, became a meme magnet on Indian social media.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/world/shehbaz-sharif-pounds-podium-during-speech-on-india-s-economic-rise-video-goes-viral-watch-article-14111353.html"
+      "region": "United States",
+      "headline": "Zakk Wylde shreds a guitar national anthem at the NFL Christmas game",
+      "summary": "The ex-Ozzy guitarist's electric Star Spangled Banner at Seahawks-Rams split fans, and the NFL's clip lit up social media.",
+      "source": "The Big Lead",
+      "url": "https://www.thebiglead.com/zakk-wyldes-viral-national-anthem-seahawks-rams-christmas-video/"
     }
   ]
 }
