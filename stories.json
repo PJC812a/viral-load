@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-27",
-  "updated": "2026-12-27T07:10:00+11:00",
+  "date": "2026-12-28",
+  "updated": "2026-12-28T07:10:00+11:00",
   "stories": [
     {
       "rank": 1,
       "region": "Australia",
-      "headline": "Sydney's wettest Christmas on record leaves Manly streets knee-deep in water",
-      "summary": "A Manly local's 'Happy Boxing Day, we are pretty flooded' clip spread widely, with jokes that the beach had come to them.",
-      "source": "news.com.au",
-      "url": "https://www.news.com.au/lifestyle/real-life/news-life/waterfront-property-aussies-wild-reaction-to-shock-floods/news-story/8f1be701a1672eee2b45c3607457d41f"
+      "headline": "Quokka caught red-handed breaking into a camper's tent on Rottnest Island",
+      "summary": "Wildlife filmmaker Elliot Connor stayed up to catch the furry thief unzipping his tent for groceries. The clip passed 1.8 million views.",
+      "source": "PerthNow",
+      "url": "https://www.perthnow.com.au/wa/perth/elliot-connor-conservationists-hilarious-video-goes-viral-after-quokka-attempts-tent-break-in-on-rottnest-c-23344091"
     },
     {
       "rank": 2,
-      "region": "Peru",
-      "headline": "TV network accused of splicing an AI mayo ad into Jim Carrey's The Grinch",
-      "summary": "Viewers shared a clip of the Grinch being force-fed chicken with condiment branding, sparking outrage and confusion across South America.",
-      "source": "CinemaBlend",
-      "url": "https://www.cinemablend.com/movies/tv-network-backlash-ai-ad-jim-carrey-grinch-movie"
+      "region": "England",
+      "headline": "Air swing and backheel produce the 'most bizarre goal ever' in League One",
+      "summary": "Two free-kick appeals, a save and a whiffed clearance ended with a Cambridge defender backheeling into his own net. It went viral worldwide.",
+      "source": "Football360",
+      "url": "https://football360.com.au/notts-county-goal-own-goal-video-watch-reaction-luka-smyth/"
     },
     {
       "rank": 3,
-      "region": "India",
-      "headline": "Fort Kochi's 200-year-old rain tree glows blue as a giant natural Christmas tree",
-      "summary": "Clips of the canopy lit with a reported 200,000-plus bulbs went viral, with one viewer saying it was 'giving Pandora'.",
-      "source": "CBSE India",
-      "url": "https://cbseindia.org/article/fort-kochi-christmas-tree-viral-video-200-year-old-rain-tree-glows-blue-asia-s-largest"
+      "region": "Kenya",
+      "headline": "President Ruto topples off a traditional stool at a Turkana cultural festival",
+      "summary": "Dressed in full Turkana regalia, Ruto fell while trying to sit inside a manyatta, and Kenyans flooded social media with jokes.",
+      "source": "Pulse Kenya",
+      "url": "https://www.pulse.co.ke/story/ruto-stumbles-and-falls-while-sitting-on-traditional-stool-kenyans-rope-in-sifuna-gachagua-as-video-goes-viral-2026122711331347992"
     },
     {
       "rank": 4,
-      "region": "Global · AI",
-      "headline": "Developer plays a vinyl record with just an iPhone camera and an AI model",
-      "summary": "Matt Beton filmed the grooves and had GPT-6.3 Astra write software to turn the pixels into sound. His clip hit 3.9 million views on X.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+      "region": "China",
+      "headline": "Chinese students joke that 10 Navy Seal pull-ups would fail their uni fitness test",
+      "summary": "A tongue-in-cheek study comparing the standards drew 100,000-plus views, as students vented about tough compulsory fitness tests.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/science/article/3379439/just-10-pull-ups-us-navy-seals-fitness-test-goes-viral-chinese-social-media"
     },
     {
       "rank": 5,
-      "region": "United States",
-      "headline": "Zakk Wylde shreds a guitar national anthem at the NFL Christmas game",
-      "summary": "The ex-Ozzy guitarist's electric Star Spangled Banner at Seahawks-Rams split fans, and the NFL's clip lit up social media.",
-      "source": "The Big Lead",
-      "url": "https://www.thebiglead.com/zakk-wyldes-viral-national-anthem-seahawks-rams-christmas-video/"
+      "region": "France · Netflix",
+      "headline": "Lily Collins insists the Emily in Paris 'mannequin' was really her stunt double",
+      "summary": "A split-second car shot from the final season drew 19 million-plus views from fans convinced it was a dummy. 'It's not AI,' she said.",
+      "source": "Briefme",
+      "url": "https://briefme.com/story/its-not-a-mannequin-and-its-not-ai-lily-collins-defends-her-stunt-double-after-an-emily-in-paris-car-shot-goes-viral/"
     }
   ]
 }
