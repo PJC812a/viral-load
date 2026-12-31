@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31T07:10:00+11:00",
+  "date": "2027-01-01",
+  "updated": "2027-01-01T07:10:00+11:00",
   "stories": [
     {
       "rank": 1,
-      "region": "Argentina",
-      "headline": "Messi answers an 11-year-old's viral letter asking for help after floods",
-      "summary": "Antonella García's open letter described her town 80% underwater from the swollen Paraná. Messi responded by pledging aid for the flood victims.",
-      "source": "Buenos Aires Herald",
-      "url": "https://buenosairesherald.com/sports/stars/messi/messi-to-aid-parana-flooding-victims-after-girls-letter-goes-viral"
+      "region": "Global",
+      "headline": "Gen Alpha's 6-7 meme takes over New Year's Eve as 2026 turns into 2027",
+      "summary": "When 26 became 27, the tween joke got its big moment. One post swapping the last digit with the meme's hand gesture passed 5.6 million views.",
+      "source": "Fast Company",
+      "url": "https://www.fastcompany.com/91664706/gen-alpha-has-a-bizarre-reason-to-be-especially-excited-about-new-years-eve-this-year"
     },
     {
       "rank": 2,
-      "region": "United Kingdom",
-      "headline": "London butcher becomes a TikTok star just by filming himself serving customers",
-      "summary": "'ButcherNick' of Chiswick's Macken Brothers gained most of his 168,000 followers in two weeks. Fans say they can't skip a single clip.",
-      "source": "The Chiswick Calendar",
-      "url": "https://chiswickcalendar.co.uk/chiswick-butcher-goes-viral-by-just-serving-customers/"
+      "region": "United States",
+      "headline": "Three polite grandmas walk into the wrong Texas house, then apologise to the camera",
+      "summary": "The Beaumont doorbell clip of the women hurrying out and saying sorry to the lens has passed 4.5 million views on TikTok.",
+      "source": "FOX 4",
+      "url": "https://www.fox4news.com/news/whose-grandmas-these-viral-southeast-texas-doorbell-video-hits-4-5-million-views"
     },
     {
       "rank": 3,
-      "region": "South Korea",
-      "headline": "Women compete to share the worst photos their boyfriends ever took of them",
-      "summary": "From blown-out exposures to a girlfriend's head hidden behind an unamused ostrich, the Korean forum thread spread worldwide.",
-      "source": "PetaPixel",
-      "url": "https://petapixel.com/2026/12/30/women-in-south-korea-compete-to-share-the-worst-photos-their-boyfriends-ever-took/"
+      "region": "Thailand",
+      "headline": "Video of Thai drivers turning a traffic jam into a roadside banquet sparks AI doubts",
+      "summary": "The New Year's Eve clip of picnic mats between stalled cars spread fast on X, but sharp-eyed viewers spotted signs it was AI-made.",
+      "source": "Asian Inquirer",
+      "url": "https://asianinquirer.com/news/entertainment/thailand-traffic-jam-roadside-banquet-ai-viral-video/"
     },
     {
       "rank": 4,
-      "region": "Nepal",
-      "headline": "Filmmaker's visit to his struggling childhood best friend passes 30 million views",
-      "summary": "Prem Syangtan's video of finding 'Patali' in hardship moved viewers to tears, and donations are pouring in from Nepalis at home and abroad.",
-      "source": "TechPana",
-      "url": "https://techpana.com/en/prem-syangtan-patali-video-goes-viral/"
+      "region": "Australia",
+      "headline": "Ben Stokes' grimace after a swig of pickle juice steals the show at the Big Bash",
+      "summary": "The England star's face after sipping the cramp remedy during the Strikers v Stars match at Adelaide Oval on New Year's Eve went viral.",
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/sports/ben-stokes-hilarious-reaction-to-pickle-juice-treatment-goes-viral-during-adelaide-strikers-vs-melbourne-stars-bbl-match-watch"
     },
     {
       "rank": 5,
-      "region": "Belgium",
-      "headline": "Retro arcade game lets players outrun Antwerp's mayor on New Year's Eve",
-      "summary": "Built in half a day to mock the city's curfew 'house arrests', the 16-bit browser game went viral within 24 hours of launching.",
-      "source": "The Brussels Times",
-      "url": "https://www.brusselstimes.com/2467567/outrun-the-mayor-retro-arcade-mocking-antwerps-new-years-house-arrests-goes-viral"
+      "region": "Mexico",
+      "headline": "Pharmacy worker loses her job over a Ferrero Rocher cat house, then Scrub Daddy steps in",
+      "summary": "Paprika Lilith turned a display headed for the bin into a home for her cats. After the internet backed her, Scrub Daddy sent new cat houses.",
+      "source": "I Can Has Cheezburger?",
+      "url": "https://cheezburger.com/47805957/cat-mom-in-mexico-turns-discarded-ferrero-rocher-display-into-a-home-for-her-cats-loses-her-pharmacy"
     }
   ]
 }
